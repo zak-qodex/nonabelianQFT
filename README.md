@@ -10,7 +10,7 @@ Papers on efficient implementations of quantum Fourier transforms over nonabelia
 | 1998 | [Fast Quantum Fourier Transforms for a Class of Non-abelian Groups](papers/01_finite_group_qft/1998_Pueschel_fast-QFT-class-of-nonabelian-groups_quant-ph-9807064.pdf) | Markus Pueschel, Martin Roetteler, Thomas Beth | [arXiv:quant-ph/9807064](https://arxiv.org/abs/quant-ph/9807064) |
 | 2003 | [Generic Quantum Fourier Transforms](papers/01_finite_group_qft/2003_Moore_generic-QFT_quant-ph-0304064.pdf) | Cristopher Moore, Daniel Rockmore, Alexander Russell | [arXiv:quant-ph/0304064](https://arxiv.org/abs/quant-ph/0304064) |
 | 2024 | [Highly-efficient quantum Fourier transformations for some nonabelian groups](papers/01_finite_group_qft/2024_Murairi_highly-efficient-QFT-nonabelian-groups_2408.00075.pdf) | Edison M. Murairi, M. Sohaib Alam, Henry Lamm, Stuart Hadfield, Erik Gustafson | [arXiv:2408.00075](https://arxiv.org/abs/2408.00075) |
-| 2026 | [Efficient Quantum Fourier Transforms For Semisimple Algebras](papers/01_finite_group_qft/2026_efficient-QFT-semisimple-algebras_2605.05337.pdf) | Ben Foxman, Barak Nehoran, Yongshan Ding | [arXiv:2605.05337](https://arxiv.org/abs/2605.05337) |
+| 2026 | [Efficient Quantum Fourier Transforms For Semisimple Algebras](papers/01_finite_group_qft/2026_Foxman_efficient-QFT-semisimple-algebras_2605.05337.pdf) | Ben Foxman, Barak Nehoran, Yongshan Ding | [arXiv:2605.05337](https://arxiv.org/abs/2605.05337) |
 | 2026 | [Quantum Fourier transform toolbox](papers/01_finite_group_qft/2026_Bruinsma_QFT-toolbox_2608.28573.pdf) | Carli Bruinsma, Pietro M. Posta, Joppe Stokvis, Dmitry Grinko, Maris Ozols | [arXiv:2608.28573](https://arxiv.org/abs/2608.28573) |
 
 ## QFT over the symmetric group and its applications
@@ -23,8 +23,8 @@ Papers on efficient implementations of quantum Fourier transforms over nonabelia
 | 2024 | [Quantum Algorithms for Representation-Theoretic Multiplicities](papers/02_symmetric_group_qft/2024_Larocca_representation-theoretic-multiplicities_2407.17649.pdf) | Martin Larocca, Vojtech Havlicek | [arXiv:2407.17649](https://arxiv.org/abs/2407.17649) |
 | 2026 | [Quantum Fourier transform for the symmetric group](papers/02_symmetric_group_qft/2026_Bruinsma_QFT-symmetric-group_2608.28569.pdf) | Carli Bruinsma, Dmitry Grinko, Maris Ozols | [arXiv:2608.28569](https://arxiv.org/abs/2608.28569) |
 | 2026 | [The Quantum Character Transform](papers/02_symmetric_group_qft/2026_Muchane_quantum-character-transform_2610.16827.pdf) | Kagwe A. Muchane | [arXiv:2610.16827](https://arxiv.org/abs/2610.16827) |
-| 2026 | [An efficient Hamiltonian-based quantum algorithm for characters of the symmetric group](papers/02_symmetric_group_qft/2026_hamiltonian-algorithm-characters-symmetric-group_2610.05752.pdf) | Dikshant Rathore, Leo Zhou | [arXiv:2610.05752](https://arxiv.org/abs/2610.05752) |
-| 2026 | [Probabilistic modeling over permutations using quantum computers](papers/02_symmetric_group_qft/2026_probabilistic-modeling-over-permutations_2603.22401.pdf) | Vasilis Belis, Giulio Crognaletti, Matteo Argenton, Michele Grossi, Maria Schuld | [arXiv:2603.22401](https://arxiv.org/abs/2603.22401) |
+| 2026 | [An efficient Hamiltonian-based quantum algorithm for characters of the symmetric group](papers/02_symmetric_group_qft/2026_Rathore_hamiltonian-algorithm-characters-symmetric-group_2610.05752.pdf) | Dikshant Rathore, Leo Zhou | [arXiv:2610.05752](https://arxiv.org/abs/2610.05752) |
+| 2026 | [Probabilistic modeling over permutations using quantum computers](papers/02_symmetric_group_qft/2026_Belis_probabilistic-modeling-over-permutations_2603.22401.pdf) | Vasilis Belis, Giulio Crognaletti, Matteo Argenton, Michele Grossi, Maria Schuld | [arXiv:2603.22401](https://arxiv.org/abs/2603.22401) |
 
 ## Schur, Clebsch-Gordan and related representation-theoretic transforms
 
@@ -41,7 +41,7 @@ Papers on efficient implementations of quantum Fourier transforms over nonabelia
 | 2023 | [Gelfand-Tsetlin basis for partially transposed permutations, with applications to quantum information](papers/03_schur_transform/2023_Grinko_gelfand-tsetlin-partially-transposed-permutations_2310.02252.pdf) | Dmitry Grinko, Adam Burchardt, Maris Ozols | [arXiv:2310.02252](https://arxiv.org/abs/2310.02252) |
 | 2025 | [The Quantum Paldus Transform: Efficient Circuits with Applications](papers/03_schur_transform/2025_Burkat_quantum-paldus-transform_2506.09151.pdf) | Jędrzej Burkat, Nathan Fitzpatrick | [arXiv:2506.09151](https://arxiv.org/abs/2506.09151) |
 | 2025 | [High-dimensional quantum Schur transforms](papers/03_schur_transform/2025_Burchardt_high-dimensional-schur-transforms_2509.22640.pdf) | Adam Burchardt, Jiani Fei, Dmitry Grinko, Martin Larocca, Maris Ozols, Sydney Timmerman, Vladyslav Visnevskyi | [arXiv:2509.22640](https://arxiv.org/abs/2509.22640) |
-| 2026 | [Unitary Schur Sampling of Qudits via Random SWAP Tests: Hunt for Antisymmetry](papers/03_schur_transform/2026_unitary-schur-sampling-random-swap-tests_2610.02103.pdf) | Shrigyan Brahmachari, David Jakab, Henry D. Pfister, Iman Marvian | [arXiv:2610.02103](https://arxiv.org/abs/2610.02103) |
+| 2026 | [Unitary Schur Sampling of Qudits via Random SWAP Tests: Hunt for Antisymmetry](papers/03_schur_transform/2026_Brahmachari_unitary-schur-sampling-random-swap-tests_2610.02103.pdf) | Shrigyan Brahmachari, David Jakab, Henry D. Pfister, Iman Marvian | [arXiv:2610.02103](https://arxiv.org/abs/2610.02103) |
 
 ## QFT and primitive gates for discrete subgroups of SU(2)/SU(3) (lattice gauge theory)
 
